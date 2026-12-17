@@ -6,10 +6,10 @@ The project consists on a NFC card themed all arround Hollow Knight. I made it s
 ## BOM
 | Reference | Component | Package | JLCPCB Part # | Quantity | Cost |
 |---|---|---|---|---:|---:|
-| C1 | 220nF 25V X7R Capacitor | 0603 | C21120 | 20 | $0.156 |
-| D1, D2 | Green LED 525nm | 0805 | C2297 | 20 | $0.326 |
-| R1, R2 | 47Ω ±1% Resistor | 0603 | C23182 | 20 | $0.030 |
-| U1 | NT3H2111 NFC IC | XQFN-8 | C710403 | 5 | $2.749 |
+| C1 | 220nF | 0603 | C21120 | 20 | $0.156 |
+| D1, D2 | Led  | 0805 | C2297 | 20 | $0.326 |
+| R1, R2 | 47Ω Resistor | 0603 | C23182 | 20 | $0.030 |
+| U1 | NT3H2111 NFC | XQFN-8 | C710403 | 5 | $2.749 |
 | | **Component Subtotal** | | | | **$3.26** |
 | | PCB Fabrication | | | | $8.90 |
 | | PCBA Assembly | | | | $44.26 |
